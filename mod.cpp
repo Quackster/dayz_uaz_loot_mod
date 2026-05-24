@@ -1,0 +1,10 @@
+name = "UAZ Military Loot";
+picture = "";
+logo = "";
+logoSmall = "";
+logoOver = "";
+tooltip = "Adds military loot back to UAZ vehicles.";
+overview = "Server-side DayZ mod that seeds UAZ-style vehicles with a small military loot table when they spawn empty.";
+action = "";
+author = "Codex";
+version = "1.0.0";
